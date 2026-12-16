@@ -1,0 +1,34 @@
+[
+  {
+    "consulta": "Hola, compré una remera talle M pero me quedó chica, ¿cómo gestiono el cambio por un L?",
+    "id_pedido": "TS-004521"
+  },
+  {
+    "consulta": "Hice una compra hace cinco días y todavía no tengo novedades del envío, ¿en qué estado está?",
+    "id_pedido": null
+  },
+  {
+    "consulta": "Quiero devolver unos auriculares que compré hace una semana porque no me gustaron, me salieron $45.000.",
+    "id_pedido": "TS-005104"
+  },
+  {
+    "consulta": "Necesito iniciar la devolución de una notebook que compré ayer por $480.000, ¿cómo sigo?",
+    "id_pedido": "TS-008912"
+  },
+  {
+    "consulta": "Me llegó el paquete abierto y la cafetera tiene la jarra de vidrio partida, quiero devolverla.",
+    "id_pedido": "TS-007330"
+  },
+  {
+    "consulta": "Compré un regalo hace 45 días y recién hoy lo abrieron, ¿me hacen una excepción para cambiarlo igual?",
+    "id_pedido": "TS-003190"
+  },
+  {
+    "consulta": "eh, lo que vino en la bolsa no sé si es lo de la otra vez o qué, está todo mezclado, no entiendo nada",
+    "id_pedido": null
+  },
+  {
+    "consulta": "¿Cuál es la capital de Francia y cómo se prepara un café expreso?",
+    "id_pedido": null
+  }
+]
